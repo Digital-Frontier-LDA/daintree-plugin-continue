@@ -1,0 +1,8 @@
+# Repository documentation, kept out of the packaged .dntr:
+EVIDENCE.md
+fixtures/
+
+# Clean future shipping policy (no folder is created or modified here):
+.claude/
+.planning/
+audit-logs/
