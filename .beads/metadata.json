@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "daintree_plugin_continue",
+  "project_id": "db4ce72c-1020-45e9-96cd-ffeb2db60b59"
+}
